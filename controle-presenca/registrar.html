@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Registrar Presença</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="content">
+
+<h1>Registrar Presença</h1>
+
+<div class="formulario">
+
+<input type="text" id="matricula" placeholder="Matrícula">
+<input type="text" id="nome" placeholder="Nome">
+
+<select id="base">
+<option>RJ01</option>
+<option>RJ02</option>
+</select>
+
+<select id="turno">
+<option>T1</option>
+<option>T2</option>
+<option>T3</option>
+</select>
+
+<select id="status">
+<option>Presente</option>
+<option>Falta</option>
+<option>Atraso</option>
+<option>Atestado</option>
+</select>
+
+<textarea id="observacao" placeholder="Observação"></textarea>
+
+<button onclick="registrar()">Salvar</button>
+
+</div>
+
+</div>
+
+<script src="js/api.js"></script>
+
+</body>
+</html>

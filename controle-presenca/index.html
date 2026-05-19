@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Controle de Presença</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>Controle de Presença</h2>
+
+<a href="index.html"><button>Dashboard</button></a>
+<a href="registrar.html"><button>Registrar Presença</button></a>
+<a href="relatorios.html"><button>Relatórios</button></a>
+</div>
+
+<div class="content">
+
+<h1>Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total</h3>
+<span id="total">0</span>
+</div>
+
+<div class="card">
+<h3>Presentes</h3>
+<span id="presentes">0</span>
+</div>
+
+<div class="card">
+<h3>Faltas</h3>
+<span id="faltas">0</span>
+</div>
+
+<div class="card">
+<h3>Absenteísmo</h3>
+<span id="absenteismo">0%</span>
+</div>
+
+</div>
+
+<div class="filtros">
+
+<select id="base">
+<option>RJ01</option>
+<option>RJ02</option>
+</select>
+
+<select id="turno">
+<option>T1</option>
+<option>T2</option>
+<option>T3</option>
+</select>
+
+<button onclick="consultar()">Consultar</button>
+
+</div>
+
+<table>
+<thead>
+<tr>
+<th>Matrícula</th>
+<th>Nome</th>
+<th>Base</th>
+<th>Turno</th>
+<th>Cargo</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="tabela"></tbody>
+</table>
+
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
